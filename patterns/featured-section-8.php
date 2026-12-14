@@ -39,7 +39,7 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"border":{"radius":"1000px"},"background":{"backgroundImage":{"url":"<?php echo esc_url( get_template_directory_uri() ); ?>/assets/img/img-1.png","id":7,"source":"file","title":"student-small"}},"dimensions":{"minHeight":"280px"},"layout":{"selfStretch":"fixed","flexSize":"400px"}},"backgroundColor":"accent","layout":{"type":"constrained"}} -->
+<!-- wp:group {"style":{"border":{"radius":"1000px"},"background":{"backgroundImage":{"url":"<?php echo esc_url( get_template_directory_uri() ); ?>/assets/img/img-1.png","source":"file","title":"student-small"}},"dimensions":{"minHeight":"280px"},"layout":{"selfStretch":"fixed","flexSize":"400px"}},"backgroundColor":"accent","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-accent-background-color has-background" style="border-radius:1000px;min-height:280px"></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div></div>
